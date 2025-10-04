@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>dev.matheus</groupId>
-    <artifactId>API-Rest</artifactId>
+    <artifactId>HelloWorld-SpringBoot</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>API-Rest</name>
     <description>API-Rest</description>
